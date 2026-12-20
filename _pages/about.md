@@ -8,7 +8,8 @@ profile:
   align: right
   image: profile.jpeg
   image_circular: false
-  more_info:
+  more_info: >-
+    <a href="mailto:yongrui@umich.edu">yongrui@umich.edu</a>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -24,7 +25,29 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-[yongrui@umich.edu](mailto:yongrui@umich.edu)
+<style>
+  .profile {
+    max-width: 210px;
+  }
+
+  .profile figure {
+    margin-bottom: 0.5rem;
+  }
+
+  .profile .more-info {
+    font-family: inherit;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  @media (max-width: 575px) {
+    .profile.float-right {
+      float: none;
+      max-width: 180px;
+      margin: 0 auto 1rem;
+    }
+  }
+</style>
 
 I am a senior pursuing B.S. degrees in **Mathematics** and **Computer Science** at the [University of Michigan](https://umich.edu/), alongside a B.S.E. in **Electrical and Computer Engineering** at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/).
 
